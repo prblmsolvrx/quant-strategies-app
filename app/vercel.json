@@ -1,5 +1,6 @@
 {
-  "buildCommand": "npm install && npx prisma generate && npm run build -- --no-lint",
+  "installCommand": "npm install --include=dev",
+  "buildCommand": "npx prisma generate && npm run build -- --no-lint",
   "outputDirectory": ".next",
   "framework": "nextjs"
 }
