@@ -1,15 +1,17 @@
 'use client'
 
 import Link from 'next/link'
-import { TradingView, Menu, X, Bell, User } from 'lucide-react'
+import { TrendingUp, Menu, X, Bell, User } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { useState } from 'react'
-import { useAuth } from '@/lib/auth'
+import { useSession } from 'next-auth/react'
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-  const { isAuthenticated, user } = useAuth()
+  const { data: session } = useSession()
+  const isAuthenticated = !!session
+  const user = session?.user
 
   return (
     <nav className="border-b border-zinc-800 bg-zinc-950/95 backdrop-blur-lg sticky top-0 z-50">
@@ -17,7 +19,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center space-x-2 group">
             <div className="relative">
-              <TradingView className="h-8 w-8 text-blue-500 group-hover:text-blue-400 transition-colors" />
+              <TrendingUp className="h-8 w-8 text-blue-500 group-hover:text-blue-400 transition-colors" />
               <div className="absolute top-0 right-0 h-2 w-2 bg-green-500 rounded-full animate-pulse" />
             </div>
             <span className="text-xl font-bold gradient-text">Quant Strategies</span>
