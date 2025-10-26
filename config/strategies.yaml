@@ -1,0 +1,557 @@
+# Strategies Configuration for The Ultimate Algorithmic Trading Encyclopedia
+# This file defines all available strategies and their default parameters
+
+strategies:
+  # =============================================================================
+  # STATISTICAL ARBITRAGE STRATEGIES
+  # =============================================================================
+  
+  - name: "Pairs Trading AAPL-MSFT"
+    type: "statistical_arbitrage"
+    category: "pairs_trading"
+    symbols: ["AAPL", "MSFT"]
+    parameters:
+      window: 20
+      entry_threshold: 2.0
+      exit_threshold: 0.5
+      p_value_threshold: 0.05
+      min_half_life: 1
+      max_half_life: 252
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Cointegration-based pairs trading between AAPL and MSFT"
+
+  - name: "Distance Pairs Trading"
+    type: "statistical_arbitrage"
+    category: "distance_pairs"
+    symbols: ["AAPL", "MSFT", "GOOGL", "AMZN"]
+    parameters:
+      entry_percentile: 0.95
+      exit_percentile: 0.50
+      window: 252
+      num_pairs: 5
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Distance-based pairs trading using Euclidean distance"
+
+  - name: "PCA Statistical Arbitrage"
+    type: "statistical_arbitrage"
+    category: "pca"
+    symbols: ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA", "NVDA"]
+    parameters:
+      n_components: 3
+      entry_threshold: 2.0
+      exit_threshold: 0.5
+      window: 252
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Principal Component Analysis based statistical arbitrage"
+
+  - name: "Kalman Filter Dynamic Hedging"
+    type: "statistical_arbitrage"
+    category: "kalman_filter"
+    symbols: ["SPY", "QQQ"]
+    parameters:
+      entry_threshold: 2.0
+      exit_threshold: 0.5
+      q_scalar: 1e-5
+      r_scalar: 1e-3
+      initial_beta: 1.0
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Dynamic hedge ratio estimation using Kalman Filter"
+
+  # =============================================================================
+  # MOMENTUM STRATEGIES
+  # =============================================================================
+
+  - name: "Momentum SPY"
+    type: "momentum"
+    category: "trend_following"
+    symbols: ["SPY"]
+    parameters:
+      lookback: 20
+      threshold: 0.02
+      rebalance_frequency: "daily"
+      volatility_target: 0.15
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Trend following momentum strategy on SPY"
+
+  - name: "Dual Momentum"
+    type: "momentum"
+    category: "dual_momentum"
+    symbols: ["SPY", "EFA", "EEM", "AGG"]
+    parameters:
+      lookback: 12
+      rebalance_frequency: "monthly"
+      momentum_threshold: 0.0
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Dual momentum strategy across asset classes"
+
+  - name: "Risk Parity Momentum"
+    type: "momentum"
+    category: "risk_parity"
+    symbols: ["SPY", "QQQ", "IWM", "EFA", "EEM"]
+    parameters:
+      lookback: 20
+      rebalance_frequency: "monthly"
+      target_volatility: 0.10
+      max_weight: 0.4
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Risk parity momentum strategy"
+
+  # =============================================================================
+  # MEAN REVERSION STRATEGIES
+  # =============================================================================
+
+  - name: "Mean Reversion QQQ"
+    type: "mean_reversion"
+    category: "rsi_mean_reversion"
+    symbols: ["QQQ"]
+    parameters:
+      sma_window: 20
+      rsi_period: 14
+      oversold_threshold: 30
+      overbought_threshold: 70
+      entry_threshold: 2.0
+      exit_threshold: 0.5
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "RSI-based mean reversion strategy on QQQ"
+
+  - name: "Bollinger Band Mean Reversion"
+    type: "mean_reversion"
+    category: "bollinger_bands"
+    symbols: ["SPY"]
+    parameters:
+      sma_window: 20
+      std_multiplier: 2.0
+      entry_threshold: 2.0
+      exit_threshold: 0.5
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Bollinger Band mean reversion strategy"
+
+  - name: "Hurst Exponent Mean Reversion"
+    type: "mean_reversion"
+    category: "hurst_exponent"
+    symbols: ["AAPL", "MSFT", "GOOGL"]
+    parameters:
+      hurst_window: 252
+      entry_threshold: 0.4
+      exit_threshold: 0.6
+      min_hurst: 0.3
+      max_hurst: 0.7
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Hurst exponent based mean reversion strategy"
+
+  # =============================================================================
+  # MARKET MAKING STRATEGIES
+  # =============================================================================
+
+  - name: "Avellaneda-Stoikov Market Making"
+    type: "market_making"
+    category: "avellaneda_stoikov"
+    symbols: ["BTC-USD"]
+    parameters:
+      risk_aversion: 0.1
+      volatility_window: 20
+      inventory_limit: 1000
+      tick_size: 0.01
+      spread_bps: 10
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Avellaneda-Stoikov optimal market making strategy"
+
+  - name: "Inventory Management Market Making"
+    type: "market_making"
+    category: "inventory_management"
+    symbols: ["ETH-USD"]
+    parameters:
+      max_inventory: 500
+      inventory_target: 0
+      spread_bps: 15
+      volatility_window: 20
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Inventory management based market making"
+
+  # =============================================================================
+  # ARBITRAGE STRATEGIES
+  # =============================================================================
+
+  - name: "ETF Arbitrage SPY"
+    type: "arbitrage"
+    category: "etf_arbitrage"
+    symbols: ["SPY", "SPXL", "SPXS"]
+    parameters:
+      threshold: 0.005
+      max_position_size: 0.1
+      rebalance_frequency: "daily"
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "ETF arbitrage strategy on SPY and leveraged ETFs"
+
+  - name: "Cross-Exchange Arbitrage"
+    type: "arbitrage"
+    category: "cross_exchange"
+    symbols: ["BTC/USDT"]
+    parameters:
+      threshold: 0.01
+      max_position_size: 0.05
+      exchanges: ["binance", "coinbase", "kraken"]
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Cross-exchange arbitrage for BTC/USDT"
+
+  # =============================================================================
+  # OPTIONS STRATEGIES
+  # =============================================================================
+
+  - name: "Iron Condor Strategy"
+    type: "options"
+    category: "iron_condor"
+    symbols: ["SPY"]
+    parameters:
+      expiration_days: 30
+      short_strike_width: 0.02
+      long_strike_width: 0.01
+      max_risk: 0.05
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Iron Condor options strategy"
+
+  - name: "Gamma Scalping"
+    type: "options"
+    category: "gamma_scalping"
+    symbols: ["SPY"]
+    parameters:
+      delta_target: 0.5
+      gamma_threshold: 0.1
+      rebalance_threshold: 0.1
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Gamma scalping options strategy"
+
+  # =============================================================================
+  # CRYPTO STRATEGIES
+  # =============================================================================
+
+  - name: "MEV Strategy"
+    type: "crypto"
+    category: "mev"
+    symbols: ["ETH"]
+    parameters:
+      gas_price_threshold: 20
+      profit_threshold: 0.01
+      max_slippage: 0.005
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Maximum Extractable Value (MEV) strategy"
+
+  - name: "DEX-CEX Arbitrage"
+    type: "crypto"
+    category: "dex_cex_arbitrage"
+    symbols: ["ETH/USDT"]
+    parameters:
+      threshold: 0.005
+      max_position_size: 0.1
+      dex_exchanges: ["uniswap", "sushiswap"]
+      cex_exchanges: ["binance", "coinbase"]
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "DEX-CEX arbitrage strategy"
+
+  - name: "Funding Rate Arbitrage"
+    type: "crypto"
+    category: "funding_rate_arbitrage"
+    symbols: ["BTC/USDT"]
+    parameters:
+      funding_threshold: 0.01
+      max_position_size: 0.2
+      rebalance_frequency: "8h"
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Funding rate arbitrage strategy"
+
+  # =============================================================================
+  # MACHINE LEARNING STRATEGIES
+  # =============================================================================
+
+  - name: "LSTM Neural Network"
+    type: "ml"
+    category: "lstm"
+    symbols: ["AAPL", "MSFT", "GOOGL"]
+    parameters:
+      sequence_length: 60
+      hidden_units: 50
+      dropout_rate: 0.2
+      learning_rate: 0.001
+      batch_size: 32
+      epochs: 100
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "LSTM neural network trading strategy"
+
+  - name: "Random Forest Strategy"
+    type: "ml"
+    category: "random_forest"
+    symbols: ["SPY"]
+    parameters:
+      n_estimators: 100
+      max_depth: 10
+      min_samples_split: 5
+      min_samples_leaf: 2
+      random_state: 42
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Random Forest machine learning strategy"
+
+  - name: "Reinforcement Learning Strategy"
+    type: "ml"
+    category: "reinforcement_learning"
+    symbols: ["BTC-USD"]
+    parameters:
+      state_size: 10
+      action_size: 3
+      learning_rate: 0.001
+      epsilon: 0.1
+      epsilon_decay: 0.995
+      epsilon_min: 0.01
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Reinforcement learning trading strategy"
+
+  # =============================================================================
+  # EVENT-DRIVEN STRATEGIES
+  # =============================================================================
+
+  - name: "Earnings Event Trading"
+    type: "event_driven"
+    category: "earnings"
+    symbols: ["AAPL", "MSFT", "GOOGL", "AMZN"]
+    parameters:
+      earnings_window: 5
+      surprise_threshold: 0.05
+      volatility_threshold: 0.3
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "Earnings event driven trading strategy"
+
+  - name: "News Sentiment Trading"
+    type: "event_driven"
+    category: "news_sentiment"
+    symbols: ["SPY", "QQQ", "IWM"]
+    parameters:
+      sentiment_threshold: 0.7
+      news_window: 1
+      volatility_multiplier: 2.0
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: true
+    description: "News sentiment based trading strategy"
+
+  # =============================================================================
+  # ILLEGAL STRATEGIES (EDUCATIONAL ONLY)
+  # =============================================================================
+
+  - name: "Spoofing Strategy (Educational)"
+    type: "illegal"
+    category: "spoofing"
+    symbols: ["BTC-USD"]
+    parameters:
+      spoof_size: 1000
+      spoof_duration: 5
+      profit_threshold: 0.01
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: false
+    description: "Spoofing strategy for educational purposes only"
+    warning: "ILLEGAL STRATEGY - FOR EDUCATIONAL PURPOSES ONLY"
+
+  - name: "Wash Trading Strategy (Educational)"
+    type: "illegal"
+    category: "wash_trading"
+    symbols: ["ETH-USD"]
+    parameters:
+      wash_size: 500
+      wash_frequency: 10
+      profit_threshold: 0.005
+    start_date: "2020-01-01"
+    end_date: "2023-12-31"
+    initial_capital: 100000
+    commission: 0.001
+    slippage: 0.0005
+    enabled: false
+    description: "Wash trading strategy for educational purposes only"
+    warning: "ILLEGAL STRATEGY - FOR EDUCATIONAL PURPOSES ONLY"
+
+# =============================================================================
+# STRATEGY GROUPS FOR PORTFOLIO CONSTRUCTION
+# =============================================================================
+
+strategy_groups:
+  conservative:
+    - "Pairs Trading AAPL-MSFT"
+    - "Mean Reversion QQQ"
+    - "ETF Arbitrage SPY"
+    description: "Conservative strategies with lower risk"
+
+  moderate:
+    - "Momentum SPY"
+    - "Bollinger Band Mean Reversion"
+    - "Avellaneda-Stoikov Market Making"
+    description: "Moderate risk strategies"
+
+  aggressive:
+    - "PCA Statistical Arbitrage"
+    - "MEV Strategy"
+    - "LSTM Neural Network"
+    description: "Aggressive strategies with higher risk"
+
+  crypto_focused:
+    - "DEX-CEX Arbitrage"
+    - "Funding Rate Arbitrage"
+    - "MEV Strategy"
+    description: "Crypto-focused strategies"
+
+  ml_focused:
+    - "LSTM Neural Network"
+    - "Random Forest Strategy"
+    - "Reinforcement Learning Strategy"
+    description: "Machine learning focused strategies"
+
+# =============================================================================
+# RISK MANAGEMENT CONFIGURATION
+# =============================================================================
+
+risk_management:
+  max_position_size: 0.1
+  max_leverage: 2.0
+  max_drawdown_limit: 0.2
+  max_volatility_limit: 0.3
+  var_limit_95: 0.05
+  var_limit_99: 0.02
+  correlation_limit: 0.8
+  sector_concentration_limit: 0.3
+  enable_stop_loss: true
+  stop_loss_threshold: 0.05
+  enable_take_profit: true
+  take_profit_threshold: 0.1
+
+# =============================================================================
+# BACKTESTING CONFIGURATION
+# =============================================================================
+
+backtesting:
+  default_commission: 0.001
+  default_slippage: 0.0005
+  default_initial_capital: 100000
+  min_data_points: 252
+  max_strategies_per_run: 10
+  enable_parallel_processing: true
+  max_workers: 4
+  benchmark_symbol: "SPY"
+  risk_free_rate: 0.02

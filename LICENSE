@@ -1,0 +1,144 @@
+MIT License
+
+Copyright (c) 2025 The Ultimate Algorithmic Trading Encyclopedia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+=============================================================================
+
+IMPORTANT LEGAL DISCLAIMERS AND WARNINGS
+
+=============================================================================
+
+EDUCATIONAL AND RESEARCH PURPOSES ONLY
+
+This software is provided for educational and research purposes only. Nothing
+in this software constitutes financial advice, investment advice, or trading
+advice. The authors and contributors are not financial advisors, and this
+software should not be used as the sole basis for making investment decisions.
+
+RISK WARNING
+
+Trading involves substantial risk of loss and is not suitable for all
+investors. Past performance is not indicative of future results. You should
+carefully consider whether trading is suitable for you in light of your
+circumstances, knowledge, and financial resources.
+
+NO FINANCIAL ADVICE
+
+The strategies, algorithms, and code contained in this software are for
+educational purposes only and do not constitute financial advice. Users should
+consult with qualified financial professionals before making any investment
+decisions.
+
+ILLEGAL STRATEGIES DISCLAIMER
+
+This software includes implementations of illegal trading strategies (such as
+spoofing, wash trading, pump and dump, etc.) for educational and research
+purposes only. These strategies are clearly marked and should NEVER be used
+in live trading or any real-world application. The inclusion of these
+strategies is solely for educational purposes to help users understand how
+such strategies work and why they are illegal.
+
+COMPLIANCE REQUIREMENTS
+
+Users are responsible for ensuring compliance with all applicable laws and
+regulations in their jurisdiction. This includes but is not limited to:
+- Securities laws and regulations
+- Commodity trading laws
+- Anti-manipulation laws
+- Market abuse regulations
+- Tax laws and reporting requirements
+
+NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+USER RESPONSIBILITY
+
+By using this software, you acknowledge and agree that:
+1. You are using this software at your own risk
+2. You are responsible for ensuring compliance with all applicable laws
+3. You will not use illegal strategies in live trading
+4. You will consult with qualified professionals before making investment decisions
+5. You understand the risks associated with trading and algorithmic trading
+6. You will not hold the authors liable for any losses or damages
+
+PROFESSIONAL ADVICE
+
+Before using any trading strategies or algorithms, users should:
+1. Consult with qualified financial professionals
+2. Understand the risks involved
+3. Ensure compliance with applicable laws and regulations
+4. Test strategies thoroughly before live implementation
+5. Implement proper risk management measures
+
+THIRD-PARTY SERVICES
+
+This software may integrate with third-party services and exchanges. Users
+are responsible for:
+1. Obtaining proper API keys and permissions
+2. Complying with third-party terms of service
+3. Understanding third-party fees and limitations
+4. Ensuring data security and privacy
+
+DATA AND PRIVACY
+
+Users are responsible for:
+1. Protecting their API keys and credentials
+2. Complying with data protection regulations
+3. Ensuring secure data storage and transmission
+4. Understanding data usage policies of third-party services
+
+UPDATES AND MODIFICATIONS
+
+The authors reserve the right to modify, update, or discontinue this software
+at any time without notice. Users should regularly check for updates and
+modifications.
+
+ACCEPTANCE OF TERMS
+
+By using this software, you acknowledge that you have read, understood, and
+agree to be bound by these terms and conditions. If you do not agree to these
+terms, you should not use this software.
+
+CONTACT
+
+For questions about this license or the software, please contact:
+contact@algorithmictradingencyclopedia.com
+
+=============================================================================
+
+END OF LICENSE AND DISCLAIMERS

@@ -1,0 +1,1402 @@
+# Exchange Configuration File
+# This file contains configuration for all supported exchanges worldwide
+
+exchanges:
+  # =============================================================================
+  # CRYPTO CEX EXCHANGES
+  # =============================================================================
+  
+  binance:
+    name: "Binance"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.binance.com"
+    api_version: "v3"
+    rate_limit: 1200
+    supported_markets: ["spot", "futures", "options", "margin"]
+    supported_order_types: ["market", "limit", "stop", "stop_limit"]
+    min_order_size: 0.001
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.001
+    taker_fee: 0.001
+    withdrawal_fee: 0.0005
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "USDT", "BNB", "ADA", "DOT", "LINK", "UNI", "SOL", "MATIC"]
+    
+  coinbase:
+    name: "Coinbase Pro"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.pro.coinbase.com"
+    api_version: "v1"
+    rate_limit: 10
+    supported_markets: ["spot"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.01
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.005
+    taker_fee: 0.005
+    withdrawal_fee: 0.001
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["US", "EU", "UK"]
+    currencies: ["BTC", "ETH", "LTC", "BCH", "ETC", "ZRX", "BAT", "USDC"]
+    
+  kraken:
+    name: "Kraken"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.kraken.com"
+    api_version: "0"
+    rate_limit: 1
+    supported_markets: ["spot", "futures"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0016
+    taker_fee: 0.0026
+    withdrawal_fee: 0.0005
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["US", "EU", "CA"]
+    currencies: ["BTC", "ETH", "XRP", "ADA", "DOT", "LINK", "UNI", "SOL"]
+    
+  kucoin:
+    name: "KuCoin"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.kucoin.com"
+    api_version: "v1"
+    rate_limit: 1800
+    supported_markets: ["spot", "futures", "margin"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.001
+    taker_fee: 0.001
+    withdrawal_fee: 0.0005
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "USDT", "KCS", "ADA", "DOT", "LINK", "UNI"]
+    
+  okx:
+    name: "OKX"
+    exchange_type: "crypto_cex"
+    base_url: "https://www.okx.com"
+    api_version: "api/v5"
+    rate_limit: 20
+    supported_markets: ["spot", "futures", "options", "margin"]
+    supported_order_types: ["market", "limit", "stop", "stop_limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0008
+    taker_fee: 0.001
+    withdrawal_fee: 0.0005
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "USDT", "OKB", "ADA", "DOT", "LINK", "UNI"]
+    
+  bybit:
+    name: "Bybit"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.bybit.com"
+    api_version: "v5"
+    rate_limit: 120
+    supported_markets: ["spot", "futures", "options"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.001
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0006
+    withdrawal_fee: 0.0005
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: false
+    staking_support: false
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "USDT", "BYBIT", "ADA", "DOT"]
+    
+  huobi:
+    name: "Huobi Global"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.huobi.pro"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot", "futures", "margin"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.002
+    taker_fee: 0.002
+    withdrawal_fee: 0.001
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "USDT", "HT", "ADA", "DOT", "LINK"]
+    
+  bitfinex:
+    name: "Bitfinex"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.bitfinex.com"
+    api_version: "v2"
+    rate_limit: 90
+    supported_markets: ["spot", "margin"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.001
+    taker_fee: 0.002
+    withdrawal_fee: 0.001
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "USDT", "LEO", "ADA", "DOT", "LINK"]
+    
+  bitmex:
+    name: "BitMEX"
+    exchange_type: "crypto_cex"
+    base_url: "https://www.bitmex.com"
+    api_version: "api/v1"
+    rate_limit: 300
+    supported_markets: ["futures"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.5
+    maker_fee: -0.00025
+    taker_fee: 0.00075
+    withdrawal_fee: 0.0005
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: false
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "XRP", "ADA", "DOT", "LINK"]
+    
+  gate:
+    name: "Gate.io"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.gateio.ws"
+    api_version: "api/v4"
+    rate_limit: 900
+    supported_markets: ["spot", "futures", "margin"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.002
+    taker_fee: 0.002
+    withdrawal_fee: 0.001
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "USDT", "GT", "ADA", "DOT", "LINK"]
+    
+  mexc:
+    name: "MEXC Global"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.mexc.com"
+    api_version: "api/v3"
+    rate_limit: 1200
+    supported_markets: ["spot", "futures"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.002
+    taker_fee: 0.002
+    withdrawal_fee: 0.001
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["BTC", "ETH", "USDT", "MX", "ADA", "DOT", "LINK"]
+    
+  # =============================================================================
+  # CRYPTO DEX EXCHANGES
+  # =============================================================================
+  
+  uniswap:
+    name: "Uniswap V3"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.thegraph.com/subgraphs/name/uniswap/uniswap-v3"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.003
+    taker_fee: 0.003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: false
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "DAI", "UNI", "LINK", "AAVE"]
+    
+  sushiswap:
+    name: "SushiSwap"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.thegraph.com/subgraphs/name/sushiswap/exchange"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.003
+    taker_fee: 0.003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: false
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "DAI", "SUSHI", "LINK", "AAVE"]
+    
+  pancakeswap:
+    name: "PancakeSwap"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.thegraph.com/subgraphs/name/pancakeswap/exchange"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0025
+    taker_fee: 0.0025
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: false
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["BNB", "BUSD", "USDT", "CAKE", "ETH", "BTCB", "ADA", "DOT"]
+    
+  curve:
+    name: "Curve Finance"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.curve.fi"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0004
+    taker_fee: 0.0004
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: false
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["USDC", "USDT", "DAI", "USDP", "TUSD", "BUSD", "FRAX", "LUSD"]
+    
+  balancer:
+    name: "Balancer"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.balancer.fi"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0025
+    taker_fee: 0.0025
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: false
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "DAI", "BAL", "LINK", "AAVE"]
+    
+  # =============================================================================
+  # TRADITIONAL EQUITY EXCHANGES
+  # =============================================================================
+  
+  nyse:
+    name: "New York Stock Exchange"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.nyse.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf", "reit"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["US"]
+    currencies: ["USD"]
+    
+  nasdaq:
+    name: "NASDAQ"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.nasdaq.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["US"]
+    currencies: ["USD"]
+    
+  lse:
+    name: "London Stock Exchange"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.londonstockexchange.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["UK"]
+    currencies: ["GBP", "EUR", "USD"]
+    
+  tse:
+    name: "Tokyo Stock Exchange"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.tse.or.jp"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 100
+    max_order_size: 1000000.0
+    tick_size: 1
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["JP"]
+    currencies: ["JPY"]
+    
+  hkex:
+    name: "Hong Kong Exchanges"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.hkex.com.hk"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["HK"]
+    currencies: ["HKD", "USD"]
+    
+  nse:
+    name: "National Stock Exchange of India"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.nseindia.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.05
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["IN"]
+    currencies: ["INR"]
+    
+  bse:
+    name: "Bombay Stock Exchange"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.bseindia.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.05
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["IN"]
+    currencies: ["INR"]
+    
+  euronext:
+    name: "Euronext"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.euronext.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["FR", "NL", "BE", "PT", "IE"]
+    currencies: ["EUR"]
+    
+  tsx:
+    name: "Toronto Stock Exchange"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.tsx.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["CA"]
+    currencies: ["CAD"]
+    
+  asx:
+    name: "Australian Securities Exchange"
+    exchange_type: "traditional_equity"
+    base_url: "https://api.asx.com.au"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["equity", "etf"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["AU"]
+    currencies: ["AUD"]
+    
+  # =============================================================================
+  # FOREX EXCHANGES
+  # =============================================================================
+  
+  oanda:
+    name: "OANDA"
+    exchange_type: "forex"
+    base_url: "https://api-fxtrade.oanda.com"
+    api_version: "v3"
+    rate_limit: 1000
+    supported_markets: ["forex", "cfd"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.00001
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["US", "EU", "UK", "AU", "JP"]
+    currencies: ["USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF", "NZD"]
+    
+  fxcm:
+    name: "FXCM"
+    exchange_type: "forex"
+    base_url: "https://api.fxcm.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["forex", "cfd"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.00001
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["US", "EU", "UK", "AU"]
+    currencies: ["USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF"]
+    
+  ig:
+    name: "IG Markets"
+    exchange_type: "forex"
+    base_url: "https://api.ig.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["forex", "cfd", "equity"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.00001
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["UK", "AU", "SG"]
+    currencies: ["USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF"]
+    
+  saxo:
+    name: "Saxo Bank"
+    exchange_type: "forex"
+    base_url: "https://api.saxobank.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["forex", "equity", "commodities"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.00001
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: true
+    staking_support: false
+    countries: ["DK", "UK", "CH", "SG"]
+    currencies: ["USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF", "DKK"]
+    
+  interactive_brokers:
+    name: "Interactive Brokers"
+    exchange_type: "forex"
+    base_url: "https://api.ibkr.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["forex", "equity", "futures", "options"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.00001
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: false
+    countries: ["US", "EU", "UK", "AU", "SG"]
+    currencies: ["USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF"]
+    
+  # =============================================================================
+  # COMMODITIES EXCHANGES
+  # =============================================================================
+  
+  cme:
+    name: "Chicago Mercantile Exchange"
+    exchange_type: "commodities"
+    base_url: "https://api.cmegroup.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["futures", "options"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: false
+    countries: ["US"]
+    currencies: ["USD"]
+    
+  ice:
+    name: "Intercontinental Exchange"
+    exchange_type: "commodities"
+    base_url: "https://api.theice.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["futures", "options"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: false
+    countries: ["US", "UK"]
+    currencies: ["USD", "GBP"]
+    
+  # Solana Ecosystem CEX Exchanges
+  backpack:
+    name: "Backpack Exchange"
+    exchange_type: "crypto_cex"
+    base_url: "https://api.backpack.exchange"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot", "futures", "perpetuals"]
+    supported_order_types: ["market", "limit", "stop", "stop_limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0001
+    taker_fee: 0.0005
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "BTC", "ETH", "SRM", "RAY", "MNGO", "ORCA", "JUP"]
+    
+  solana_serum:
+    name: "Serum DEX"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.projectserum.com"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0022
+    taker_fee: 0.0022
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: false
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "SRM", "RAY", "MNGO", "ORCA", "STEP"]
+    
+  solana_raydium:
+    name: "Raydium"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.raydium.io"
+    api_version: "v2"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0025
+    taker_fee: 0.0025
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "RAY", "SRM", "ORCA", "STEP", "MNGO"]
+    
+  solana_orca:
+    name: "Orca"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.orca.so"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.003
+    taker_fee: 0.003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "ORCA", "RAY", "SRM", "STEP", "MNGO"]
+    
+  solana_saber:
+    name: "Saber"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.saber.so"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0004
+    taker_fee: 0.0004
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "SBR", "RAY", "SRM", "ORCA"]
+    
+  solana_jupiter:
+    name: "Jupiter"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.jupiter.ag"
+    api_version: "v4"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0025
+    taker_fee: 0.0025
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: false
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "JUP", "RAY", "SRM", "ORCA", "STEP"]
+    
+  solana_stepn:
+    name: "STEPN"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.stepn.com"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.003
+    taker_fee: 0.003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "GMT", "GST", "RAY", "SRM"]
+    
+  # New Generation DEX Exchanges
+  asterdex:
+    name: "AsterDex"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.asterdex.com"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot", "futures"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0001
+    taker_fee: 0.0005
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "ASTER", "ARB", "OP"]
+    
+  hyperliquid:
+    name: "Hyperliquid"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.hyperliquid.xyz"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot", "futures", "perpetuals"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0002
+    taker_fee: 0.0004
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: false
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "ARB", "OP", "MATIC"]
+    
+  dydx:
+    name: "dYdX"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.dydx.exchange"
+    api_version: "v3"
+    rate_limit: 100
+    supported_markets: ["spot", "futures", "perpetuals"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0005
+    taker_fee: 0.0015
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "DYDX", "ARB", "OP"]
+    
+  perpetual_protocol:
+    name: "Perpetual Protocol"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.perp.com"
+    api_version: "v2"
+    rate_limit: 100
+    supported_markets: ["perpetuals"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0001
+    taker_fee: 0.0003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "PERP", "ARB", "OP"]
+    
+  gmx:
+    name: "GMX"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.gmx.io"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot", "futures", "perpetuals"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0001
+    taker_fee: 0.0003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "GMX", "ARB", "AVAX"]
+    
+  gains_network:
+    name: "Gains Network"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.gains.trade"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["futures", "perpetuals"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0001
+    taker_fee: 0.0003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "WBTC", "GNS", "POLYGON"]
+    
+  synthetix:
+    name: "Synthetix"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.synthetix.io"
+    api_version: "v2"
+    rate_limit: 100
+    supported_markets: ["spot", "futures"]
+    supported_order_types: ["market", "limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0003
+    taker_fee: 0.0003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "SNX", "OP", "ARB"]
+    
+  kwenta:
+    name: "Kwenta"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.kwenta.io"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot", "futures"]
+    supported_order_types: ["market", "limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0003
+    taker_fee: 0.0003
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "KWENTA", "OP", "ARB"]
+    
+  lyra:
+    name: "Lyra"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.lyra.finance"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["options"]
+    supported_order_types: ["market", "limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.001
+    taker_fee: 0.001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "LYRA", "OP", "ARB"]
+    
+  polynomial:
+    name: "Polynomial"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.polynomial.fi"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["options", "futures"]
+    supported_order_types: ["market", "limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.001
+    taker_fee: 0.001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["ETH", "USDC", "USDT", "POL", "OP", "ARB"]
+    
+  # Additional Solana Ecosystem
+  solana_mango:
+    name: "Mango Markets"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.mango.markets"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot", "futures", "perpetuals"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0005
+    taker_fee: 0.0005
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "MNGO", "RAY", "SRM", "ORCA"]
+    
+  solana_meteora:
+    name: "Meteora"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.meteora.ag"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0025
+    taker_fee: 0.0025
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "METEORA", "RAY", "SRM", "ORCA"]
+    
+  solana_aldrin:
+    name: "Aldrin"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.aldrin.com"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0025
+    taker_fee: 0.0025
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "RIN", "RAY", "SRM", "ORCA"]
+    
+  solana_cropper:
+    name: "Cropper"
+    exchange_type: "crypto_dex"
+    base_url: "https://api.cropper.finance"
+    api_version: "v1"
+    rate_limit: 100
+    supported_markets: ["spot"]
+    supported_order_types: ["limit"]
+    min_order_size: 0.0001
+    max_order_size: 1000000.0
+    tick_size: 0.0001
+    maker_fee: 0.0025
+    taker_fee: 0.0025
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: false
+    websocket_support: true
+    futures_support: false
+    margin_support: false
+    staking_support: true
+    countries: ["global"]
+    currencies: ["SOL", "USDC", "USDT", "CROP", "RAY", "SRM", "ORCA"]
+    
+  nymex:
+    name: "New York Mercantile Exchange"
+    exchange_type: "commodities"
+    base_url: "https://api.nymex.com"
+    api_version: "v1"
+    rate_limit: 1000
+    supported_markets: ["futures", "options"]
+    supported_order_types: ["market", "limit", "stop"]
+    min_order_size: 1
+    max_order_size: 1000000.0
+    tick_size: 0.01
+    maker_fee: 0.0001
+    taker_fee: 0.0001
+    withdrawal_fee: 0.0
+    deposit_enabled: true
+    withdrawal_enabled: true
+    trading_enabled: true
+    sandbox_available: true
+    websocket_support: true
+    futures_support: true
+    margin_support: true
+    staking_support: false
+    countries: ["US"]
+    currencies: ["USD"]
+

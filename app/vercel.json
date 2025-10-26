@@ -1,0 +1,9 @@
+{
+  "buildCommand": "cd app && npm install && npx prisma generate && npm run build",
+  "outputDirectory": "app/.next",
+  "framework": "nextjs",
+  "installCommand": "cd app && npm install",
+  "env": {
+    "DATABASE_URL": "@database_url"
+  }
+}

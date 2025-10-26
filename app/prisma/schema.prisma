@@ -1,0 +1,102 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String?
+  image         String?
+  emailVerified DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  accounts      Account[]
+  sessions      Session[]
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Strategy {
+  id               String   @id @default(cuid())
+  name             String
+  category         String
+  description      String
+  sharpeRatio      Float    @default(0)
+  returnPercentage Float    @default(0)
+  status           String   @default("active")
+  parameters       Json?
+  performanceData  Json?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([category])
+  @@index([status])
+}
+
+model Backtest {
+  id              String   @id @default(cuid())
+  strategyId      String
+  startDate       DateTime
+  endDate         DateTime
+  initialCapital  Float
+  totalReturn     Float
+  sharpeRatio     Float
+  maxDrawdown     Float
+  winRate         Float
+  totalTrades     Int
+  results         Json?
+  createdAt       DateTime @default(now())
+
+  @@index([strategyId])
+}
+
+model Trade {
+  id           String   @id @default(cuid())
+  strategyId   String
+  symbol       String
+  side         String
+  quantity     Float
+  entryPrice   Float
+  exitPrice    Float?
+  pnl          Float?
+  status       String   @default("open")
+  entryDate    DateTime @default(now())
+  exitDate     DateTime?
+
+  @@index([strategyId])
+  @@index([symbol])
+  @@index([status])
+}
+
