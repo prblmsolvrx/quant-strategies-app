@@ -412,6 +412,45 @@ export const ALL_STRATEGIES: Strategy[] = [
     tags: ['market-making', 'inventory'],
     lastUpdated: '2024-01-16'
   },
+  {
+    id: 'statistical-market-making',
+    name: 'Statistical Market Making',
+    category: 'market-making',
+    description: 'Market making using statistical models',
+    sharpeRatio: 1.8,
+    return: 14.2,
+    maxDrawdown: 7.1,
+    winRate: 64.5,
+    status: 'active',
+    tags: ['market-making', 'statistical'],
+    lastUpdated: '2024-01-15'
+  },
+  {
+    id: 'adaptive-market-making',
+    name: 'Adaptive Market Making',
+    category: 'market-making',
+    description: 'Market making with adaptive spread adjustment',
+    sharpeRatio: 2.3,
+    return: 15.6,
+    maxDrawdown: 6.8,
+    winRate: 69.2,
+    status: 'active',
+    tags: ['market-making', 'adaptive'],
+    lastUpdated: '2024-01-17'
+  },
+  {
+    id: 'liquidity-provision',
+    name: 'Automated Liquidity Provision',
+    category: 'market-making',
+    description: 'Automated liquidity provision across venues',
+    sharpeRatio: 1.9,
+    return: 13.8,
+    maxDrawdown: 7.3,
+    winRate: 67.1,
+    status: 'active',
+    tags: ['market-making', 'liquidity'],
+    lastUpdated: '2024-01-14'
+  },
 
   // Crypto & DeFi (20 strategies)
   {
@@ -452,6 +491,71 @@ export const ALL_STRATEGIES: Strategy[] = [
     status: 'active',
     tags: ['crypto', 'arbitrage', 'dex'],
     lastUpdated: '2024-01-20'
+  },
+  {
+    id: 'funding-rate-arbitrage',
+    name: 'Funding Rate Arbitrage',
+    category: 'crypto',
+    description: 'Arbitrage across perpetual futures funding rates',
+    sharpeRatio: 2.9,
+    return: 35.4,
+    maxDrawdown: 11.2,
+    winRate: 68.9,
+    status: 'active',
+    tags: ['crypto', 'funding-rate', 'arbitrage'],
+    lastUpdated: '2024-01-18'
+  },
+  {
+    id: 'flash-loan-arbitrage',
+    name: 'Flash Loan Arbitrage',
+    category: 'crypto',
+    description: 'Flash loan-based arbitrage opportunities',
+    sharpeRatio: 4.2,
+    return: 52.1,
+    maxDrawdown: 9.8,
+    winRate: 78.5,
+    status: 'active',
+    tags: ['crypto', 'flash-loan', 'arbitrage'],
+    lastUpdated: '2024-01-21'
+  },
+  {
+    id: 'liquidity-mining',
+    name: 'Liquidity Mining Bot',
+    category: 'crypto',
+    description: 'Automated liquidity mining across DEXs',
+    sharpeRatio: 2.4,
+    return: 41.6,
+    maxDrawdown: 14.2,
+    winRate: 70.3,
+    status: 'active',
+    tags: ['crypto', 'liquidity-mining', 'defi'],
+    lastUpdated: '2024-01-19'
+  },
+  {
+    id: 'cross-chain-arbitrage',
+    name: 'Cross-Chain Arbitrage',
+    category: 'crypto',
+    description: 'Arbitrage across different blockchain networks',
+    sharpeRatio: 3.8,
+    return: 48.9,
+    maxDrawdown: 13.5,
+    winRate: 72.4,
+    status: 'active',
+    tags: ['crypto', 'cross-chain', 'arbitrage'],
+    lastUpdated: '2024-01-20'
+  },
+  {
+    id: 'front-running-bot',
+    name: 'Front-Running Protection',
+    category: 'crypto',
+    description: 'Protection strategies against front-running',
+    sharpeRatio: 2.6,
+    return: 29.3,
+    maxDrawdown: 10.7,
+    winRate: 65.8,
+    status: 'active',
+    tags: ['crypto', 'protection', 'security'],
+    lastUpdated: '2024-01-17'
   },
 
   // Event-Driven (10 strategies)
